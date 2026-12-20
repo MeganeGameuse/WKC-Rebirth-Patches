@@ -1,0 +1,61 @@
+Version: 1.2
+
+# WHITE KNIGHT CHRONICLES REBIRTH - Module : Georama - Free Georama (70 recettes)
+# Auteur et mainteneur : MeganeGameuse - White Knight Chronicle - Rebirth
+# Patch autonome a importer a part (US 01.01, BLUS30784). Provenance des modules : CREDITS.md.
+
+PPU-c5e01068965ae9b5e98fc0b50b6520e1184e4fba:
+  "[REBIRTH] Georama - Free Georama (70 recettes)":
+    Games:
+      "White Knight Chronicles II":
+        BLUS30784: ["01.01"]
+    Author: "MeganeGameuse"
+    Patch Version: "1.1"
+    Notes: "Necessite g0101h.psarc.sdat dans le dossier USRDIR du jeu. Archive non incluse. Les ameliorations conservent leurs couts. Ne pas activer sans le fichier requis. NE FONCTIONNE PAS actuellement."
+    Patch:
+      - [calloc, 0x0006DD5C, 45]
+      - [be32, 0x00000000, 0x2F80001F]
+      - [be32, 0x00000000, 0x409E00AC]
+      - [be32, 0x00000000, 0x814B0000]
+      - [be32, 0x00000000, 0x3D202F48]
+      - [be32, 0x00000000, 0x61294444]
+      - [be32, 0x00000000, 0x7F8A4800]
+      - [be32, 0x00000000, 0x409E0098]
+      - [be32, 0x00000000, 0x814B0004]
+      - [be32, 0x00000000, 0x3D205F47]
+      - [be32, 0x00000000, 0x6129414D]
+      - [be32, 0x00000000, 0x7F8A4800]
+      - [be32, 0x00000000, 0x409E0084]
+      - [be32, 0x00000000, 0x814B0008]
+      - [be32, 0x00000000, 0x3D204544]
+      - [be32, 0x00000000, 0x61294154]
+      - [be32, 0x00000000, 0x7F8A4800]
+      - [be32, 0x00000000, 0x409E0070]
+      - [be32, 0x00000000, 0x814B000C]
+      - [be32, 0x00000000, 0x3D20412F]
+      - [be32, 0x00000000, 0x61297030]
+      - [be32, 0x00000000, 0x7F8A4800]
+      - [be32, 0x00000000, 0x409E005C]
+      - [be32, 0x00000000, 0x814B0010]
+      - [be32, 0x00000000, 0x3D203130]
+      - [be32, 0x00000000, 0x61293168]
+      - [be32, 0x00000000, 0x7F8A4800]
+      - [be32, 0x00000000, 0x409E0048]
+      - [be32, 0x00000000, 0x814B0014]
+      - [be32, 0x00000000, 0x3D202E70]
+      - [be32, 0x00000000, 0x61297361]
+      - [be32, 0x00000000, 0x7F8A4800]
+      - [be32, 0x00000000, 0x409E0034]
+      - [be32, 0x00000000, 0x814B0018]
+      - [be32, 0x00000000, 0x3D207263]
+      - [be32, 0x00000000, 0x61292E73]
+      - [be32, 0x00000000, 0x7F8A4800]
+      - [be32, 0x00000000, 0x409E0020]
+      - [be32, 0x00000000, 0x814B001C]
+      - [be32, 0x00000000, 0x3D206461]
+      - [be32, 0x00000000, 0x61297400]
+      - [be32, 0x00000000, 0x7F8A4800]
+      - [be32, 0x00000000, 0x409E000C]
+      - [be32, 0x00000000, 0x39200067]
+      - [be32, 0x00000000, 0x992B000E]
+      - [be32, 0x00000000, 0x813E001C]

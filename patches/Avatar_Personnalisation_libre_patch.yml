@@ -1,0 +1,29 @@
+Version: 1.2
+
+# WHITE KNIGHT CHRONICLES REBIRTH - Module : Avatar - Personnalisation libre (essai)
+# Auteur et mainteneur : MeganeGameuse - White Knight Chronicle - Rebirth
+# Patch autonome a importer a part (US 01.01, BLUS30784). Provenance des modules : CREDITS.md.
+
+PPU-c5e01068965ae9b5e98fc0b50b6520e1184e4fba:
+  "[REBIRTH] Avatar - Personnalisation libre (essai)":
+    Games:
+      "White Knight Chronicles II":
+        BLUS30784: ["01.01"]
+    Author: "MeganeGameuse"
+    Patch Version: "0.1"
+    Notes: "Prototype local : Pierre de logique > Personnaliser avatar. Personnalisation sans consommation du ticket. Sauvegarder avant le test ; validation communautaire en attente."
+    Patch:
+      - [be32, 0x00643DFC, 0x48000964]
+      - [be32, 0x00644760, 0x811F075C]
+      - [be32, 0x00644764, 0x75081000]
+      - [be32, 0x00644768, 0x40820010]
+      - [be32, 0x0064476C, 0x419EF854]
+      - [be32, 0x00644770, 0x4BFFF690]
+      - [be32, 0x00644778, 0x811F01CC]
+      - [be32, 0x0064477C, 0x65080800]
+      - [be32, 0x00644780, 0x911F01CC]
+      - [be32, 0x00644784, 0x38600001]
+      - [be32, 0x00644788, 0x4BFFF850]
+      - [be32, 0x00645E30, 0x480007F4]
+      - [be32, 0x007F9978, 0x38600001]
+      - [be32, 0x007FA02C, 0x48000064]

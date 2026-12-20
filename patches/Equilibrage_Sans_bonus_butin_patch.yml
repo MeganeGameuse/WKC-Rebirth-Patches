@@ -1,0 +1,17 @@
+Version: 1.2
+
+# WHITE KNIGHT CHRONICLES REBIRTH - Module : Equilibrage - Sans bonus de butin
+# Origine : tiers du Discord de la communaute (auteur non precise, partage confirme par Corazza)
+# Patch autonome a importer a part (US 01.01, BLUS30784). Provenance des modules : CREDITS.md.
+
+PPU-c5e01068965ae9b5e98fc0b50b6520e1184e4fba:
+  "[REBIRTH] Equilibrage - Sans bonus de butin":
+    Games:
+      "White Knight Chronicles II":
+        BLUS30784: ["01.01"]
+    Author: "Tiers du Discord (auteur non precise)"
+    Patch Version: "1.0"
+    Notes: "Optionnel : desactive les tickets +1 butin et +1 recompense de quete. Code tiers conserve ; credits originaux dans CREDITS.md."
+    Patch:
+      - [be32, 0x00322BA8, 0x38600000]
+      - [be32, 0x00321F08, 0x38600000]

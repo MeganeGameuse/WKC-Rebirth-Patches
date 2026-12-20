@@ -1,0 +1,109 @@
+Version: 1.2
+
+# WHITE KNIGHT CHRONICLES REBIRTH - Module HUD Cible v1.0
+# Auteur et mainteneur : MeganeGameuse - White Knight Chronicle - Rebirth
+# Patch autonome a importer a part. Les deux entrees vont ensemble : Cristaux PV/PM + Niveau.
+# Ne pas activer avec une ancienne version du module (v0.1 / v0.2, meme point d accroche 0x8964F0).
+# US 01.01 uniquement (BLUS30784).
+
+PPU-c5e01068965ae9b5e98fc0b50b6520e1184e4fba:
+  "[REBIRTH] HUD Cible - Cristaux PV/PM":
+    Games:
+      "White Knight Chronicles II":
+        BLUS30784: ["01.01"]
+    Author: "MeganeGameuse"
+    Patch Version: "1.0"
+    Notes: "Le panneau Cible des monstres reprend l affichage des allies : cristaux, jauges, PV et PM. A activer avec HUD Cible - Niveau. Teste en jeu sous RPCS3 0.0.44 (US 01.01). Redemarrage du jeu requis."
+    Patch:
+      - [calloc, 0x00895FB0, 7]
+      - [be32, 0x00000000, 0x2F830000]
+      - [be32, 0x00000000, 0x419E0014]
+      - [be32, 0x00000000, 0x88030038]
+      - [be32, 0x00000000, 0x2F800003]
+      - [be32, 0x00000000, 0x409E0008]
+      - [be32, 0x00000000, 0x3BA00001]
+      - [be32, 0x00000000, 0x2F9D0002]
+
+  "[REBIRTH] HUD Cible - Niveau":
+    Games:
+      "White Knight Chronicles II":
+        BLUS30784: ["01.01"]
+    Author: "MeganeGameuse"
+    Patch Version: "1.0"
+    Notes: "Ajoute (Lv. N) apres le nom du monstre dans le panneau Cible. Noms de plus de 38 caracteres inchanges. Teste en jeu sous RPCS3 0.0.44 (US 01.01). Redemarrage du jeu requis."
+    Patch:
+      - [calloc, 0x008964F0, 74]
+      - [be32, 0x00000000, 0x48000048]
+      - [be32, 0x00000000, 0x39200001]
+      - [be32, 0x00000000, 0x3940000A]
+      - [be32, 0x00000000, 0x7D684B96]
+      - [be32, 0x00000000, 0x7F8B5040]
+      - [be32, 0x00000000, 0x419C000C]
+      - [be32, 0x00000000, 0x7D2951D6]
+      - [be32, 0x00000000, 0x4BFFFFF0]
+      - [be32, 0x00000000, 0x7D684B96]
+      - [be32, 0x00000000, 0x398B0030]
+      - [be32, 0x00000000, 0x99870000]
+      - [be32, 0x00000000, 0x38E70001]
+      - [be32, 0x00000000, 0x7D6B49D6]
+      - [be32, 0x00000000, 0x7D0B4050]
+      - [be32, 0x00000000, 0x7D295396]
+      - [be32, 0x00000000, 0x2B890000]
+      - [be32, 0x00000000, 0x409EFFE0]
+      - [be32, 0x00000000, 0x4E800020]
+      - [be32, 0x00000000, 0x88150038]
+      - [be32, 0x00000000, 0x2F800003]
+      - [be32, 0x00000000, 0x409E00D4]
+      - [be32, 0x00000000, 0x881C0000]
+      - [be32, 0x00000000, 0x2F800000]
+      - [be32, 0x00000000, 0x419E00C8]
+      - [be32, 0x00000000, 0x38600000]
+      - [be32, 0x00000000, 0xF8410028]
+      - [be32, 0x00000000, 0x3C42FFFF]
+      - [be32, 0x00000000, 0x38420090]
+      - [be32, 0x00000000, 0x8162E3F8]
+      - [be32, 0x00000000, 0x812B0000]
+      - [be32, 0x00000000, 0x8129006C]
+      - [be32, 0x00000000, 0x88090010]
+      - [be32, 0x00000000, 0x2F800000]
+      - [be32, 0x00000000, 0x419E0020]
+      - [be32, 0x00000000, 0x81290008]
+      - [be32, 0x00000000, 0x8069010C]
+      - [be32, 0x00000000, 0x80950000]
+      - [be32, 0x00000000, 0x3D80003A]
+      - [be32, 0x00000000, 0x618C3774]
+      - [be32, 0x00000000, 0x7D8903A6]
+      - [be32, 0x00000000, 0x4E800421]
+      - [be32, 0x00000000, 0xE8410028]
+      - [be32, 0x00000000, 0x2F830000]
+      - [be32, 0x00000000, 0x419E0078]
+      - [be32, 0x00000000, 0x81230000]
+      - [be32, 0x00000000, 0x3D400135]
+      - [be32, 0x00000000, 0x614A95C8]
+      - [be32, 0x00000000, 0x7F895040]
+      - [be32, 0x00000000, 0x409E0064]
+      - [be32, 0x00000000, 0x88A3003C]
+      - [be32, 0x00000000, 0x80C30030]
+      - [be32, 0x00000000, 0xA083003A]
+      - [be32, 0x00000000, 0x7F87E378]
+      - [be32, 0x00000000, 0x88070000]
+      - [be32, 0x00000000, 0x2F800000]
+      - [be32, 0x00000000, 0x419E000C]
+      - [be32, 0x00000000, 0x38E70001]
+      - [be32, 0x00000000, 0x4BFFFFF0]
+      - [be32, 0x00000000, 0x7C1C3850]
+      - [be32, 0x00000000, 0x2B800026]
+      - [be32, 0x00000000, 0x419D0034]
+      - [be32, 0x00000000, 0x3C002028]
+      - [be32, 0x00000000, 0x60004C76]
+      - [be32, 0x00000000, 0x90070000]
+      - [be32, 0x00000000, 0x38002E20]
+      - [be32, 0x00000000, 0xB0070004]
+      - [be32, 0x00000000, 0x38E70006]
+      - [be32, 0x00000000, 0x7CA82B78]
+      - [be32, 0x00000000, 0x4BFFFEF5]
+      - [be32, 0x00000000, 0x38000029]
+      - [be32, 0x00000000, 0x98070000]
+      - [be32, 0x00000000, 0x38000000]
+      - [be32, 0x00000000, 0x98070001]
+      - [be32, 0x00000000, 0x813D0014]

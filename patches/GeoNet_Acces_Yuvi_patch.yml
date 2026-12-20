@@ -1,0 +1,17 @@
+Version: 1.2
+
+# WHITE KNIGHT CHRONICLES REBIRTH - Module : GeoNet - Acces (Yuvi)
+# Auteur : Yuvi (travail non modifie, partage confirme par Corazza, equipe de Yuvi)
+# Patch autonome a importer a part (US 01.01, BLUS30784). Provenance des modules : CREDITS.md.
+
+PPU-c5e01068965ae9b5e98fc0b50b6520e1184e4fba:
+  "[REBIRTH] GeoNet - Acces (Yuvi)":
+    Games:
+      "White Knight Chronicles II":
+        BLUS30784: ["01.01"]
+    Author: "Yuvi"
+    Patch Version: "1.0"
+    Notes: "Restauration de l acces GeoNet (code produit). Remerciements a Yuvi pour son travail de restauration reseau. Travail de Yuvi, non modifie."
+    Patch:
+      - [be32, 0x0092CA60, 0x4829A171]
+      - [be32, 0x0092CA68, 0x3BA00000]

@@ -1,0 +1,17 @@
+Version: 1.2
+
+# WHITE KNIGHT CHRONICLES REBIRTH - Module : GeoNet - Droits NP (Yuvi)
+# Auteur : Yuvi (travail non modifie, partage confirme par Corazza, equipe de Yuvi)
+# Patch autonome a importer a part (US 01.01, BLUS30784). Provenance des modules : CREDITS.md.
+
+PPU-c5e01068965ae9b5e98fc0b50b6520e1184e4fba:
+  "[REBIRTH] GeoNet - Droits NP (Yuvi)":
+    Games:
+      "White Knight Chronicles II":
+        BLUS30784: ["01.01"]
+    Author: "Yuvi"
+    Patch Version: "1.0"
+    Notes: "A activer uniquement apres la premiere creation de la page personnelle HOMEPAGE sur GeoNet. Sinon le jeu peut considerer le joueur comme nouveau et bloquer ses fonctions. Merci a Yuvi pour la restauration GeoNet. Travail de Yuvi, non modifie."
+    Patch:
+      - [be32, 0x001155B8, 0x60000000]
+      - [be32, 0x001155C4, 0x4BFFFF78]

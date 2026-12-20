@@ -1,0 +1,30 @@
+# Fichiers du jeu : ne jamais versionner
+*.iso
+*.ISO
+*.BIN
+*.bin
+*.elf
+*.self
+*.pkg
+PS3_GAME/
+USRDIR/
+dev_hdd0/
+
+# Saves personnelles
+*.PFD
+PARAM.SFO
+saves_backup/
+
+# Builds (publiés en Releases)
+dist/
+build/
+*.exe
+
+# Secrets et divers
+.env
+*.log
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
