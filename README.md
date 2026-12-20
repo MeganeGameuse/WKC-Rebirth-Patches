@@ -4,10 +4,12 @@ Patchs communautaires pour **White Knight Chronicles II** (US 01.01, `BLUS30784`
 Créés et maintenus par **MeganeGameuse**.
 
 ## Comment les utiliser
-1. Télécharge le fichier `_patch.yml` qui t'intéresse (bouton **Raw**, puis « Enregistrer sous »), ou `patches/imported_patch.yml` pour tout avoir d'un coup.
-2. Dans RPCS3 : **Configuration**, **Patch Manager**, puis importe le fichier.
-3. Active les patchs voulus pour le jeu `BLUS30784`.
+1. Ferme RPCS3. Télécharge le fichier `_patch.yml` qui t'intéresse (bouton **Download raw file**), ou `patches/White_Knight_ChronicleREBIRTH_patch.yml` pour tout avoir d'un coup. Ne le renomme pas.
+2. Copie-le dans le dossier `patches` de RPCS3 (celui de `rpcs3.exe`), à côté de `patch.yml`. Choisis une seule méthode : le patch complet **ou** les modules séparés, jamais les deux.
+3. Relance RPCS3, clic droit sur le jeu, **Manage Game Patches** (ou menu **Manage → Game Patches**), coche les patchs voulus pour `BLUS30784` et enregistre (**Save**). Lance ensuite le jeu à neuf.
 4. Version prévue : **US 01.01 uniquement**. Ne pas activer deux versions du même module.
+
+Tutoriel complet dans le Discord de la communauté : TUTO 03, forum installation-rpcs3.
 
 ## Les patchs
 Un fichier par patch, plus deux fichiers complets qui regroupent tout.
@@ -15,7 +17,7 @@ Un fichier par patch, plus deux fichiers complets qui regroupent tout.
 | Fichier | Contenu | Auteur |
 |---|---|---|
 | `White_Knight_ChronicleREBIRTH_patch.yml` | **Patch complet** : tous les modules réunis | Compilation MeganeGameuse |
-| `imported_patch.yml` | Identique, au format `imported_patch.yml` de RPCS3 | Compilation MeganeGameuse |
+| `imported_patch.yml` | Identique au patch complet, au format `imported_patch.yml` de RPCS3 (ne pas l'utiliser en plus du patch complet) | Compilation MeganeGameuse |
 | `Gameplay_Smart_Aggro_patch.yml` | Aggro de proximité réduite | MeganeGameuse |
 | `HUD_Cible_patch.yml` | Panneau Cible : cristaux PV/PM, jauges et niveau (2 entrées à activer ensemble) | MeganeGameuse |
 | `Avatar_Personnalisation_libre_patch.yml` | Personnalisation d'avatar sans ticket (essai : sauvegarde avant test) | MeganeGameuse |
