@@ -1,7 +1,7 @@
 Version: 1.2
 
 # WHITE KNIGHT CHRONICLES REBIRTH - Community Patch V1.0
-# Compilation : MeganeGameuse - White Knight Chronicle - Rebirth. Modules GeoNet : Yuvi. Module DLC Restoration Pack : Corazza. Modules Equilibrage : tiers du Discord (auteur non precise).
+# Compilation : MeganeGameuse - White Knight Chronicle - Rebirth. Modules GeoNet : Yuvi. Module DLC Restoration Pack : Tyler + Claude / Corazza + Claude. Modules Equilibrage : Tyler + Claude.
 # Remerciements a Yuvi pour son travail de restauration de GeoNet.
 # Edition communautaire non officielle. Provenance des modules : CREDITS.md.
 # US 01.01 uniquement (BLUS30784). Importer via le gestionnaire RPCS3.
@@ -498,7 +498,7 @@ PPU-c5e01068965ae9b5e98fc0b50b6520e1184e4fba:
     Games:
       "White Knight Chronicles II":
         BLUS30784: ["01.01"]
-    Author: "Corazza"
+    Author: "Tyler + Claude / Corazza + Claude"
     Patch Version: "3.1"
     Notes: "Pack DLC tiers v3.1 conserve integralement ; credits originaux dans CREDITS.md. Sauvegarder avant utilisation. Tickets, elements et terrains Georama, couleurs de chevaliers, artefacts et concierges. Table de 457 objets US. Le code source tente d exclure les contenus WKC2 non publies, mais inclut les DLC WKC1 sans verification exhaustive de leur publication. Utiliser uniquement pour les contenus auxquels vous avez droit et dans le respect des regles du service. Merci a Yuvi pour son travail de restauration reseau GeoNet, distinct du code DLC."
     Patch:
@@ -1062,7 +1062,7 @@ PPU-c5e01068965ae9b5e98fc0b50b6520e1184e4fba:
     Games:
       "White Knight Chronicles II":
         BLUS30784: ["01.01"]
-    Author: "Tiers du Discord (auteur non precise)"
+    Author: "Tyler + Claude"
     Patch Version: "1.0"
     Notes: "Optionnel : desactive les bonus des tickets EXP et RG. Code tiers conserve ; credits originaux dans CREDITS.md."
     Patch:
@@ -1075,7 +1075,7 @@ PPU-c5e01068965ae9b5e98fc0b50b6520e1184e4fba:
     Games:
       "White Knight Chronicles II":
         BLUS30784: ["01.01"]
-    Author: "Tiers du Discord (auteur non precise)"
+    Author: "Tyler + Claude"
     Patch Version: "1.0"
     Notes: "Optionnel : desactive les tickets +1 butin et +1 recompense de quete. Code tiers conserve ; credits originaux dans CREDITS.md."
     Patch:

@@ -1,7 +1,7 @@
 Version: 1.2
 
 # WHITE KNIGHT CHRONICLES REBIRTH - Module : Equilibrage - Sans bonus EXP et RG
-# Origine : tiers du Discord de la communaute (auteur non precise, partage confirme par Corazza)
+# Auteur : Tyler + Claude (patch du Discord de la communaute, partage confirme par Corazza)
 # Patch autonome a importer a part (US 01.01, BLUS30784). Provenance des modules : CREDITS.md.
 
 PPU-c5e01068965ae9b5e98fc0b50b6520e1184e4fba:
@@ -9,7 +9,7 @@ PPU-c5e01068965ae9b5e98fc0b50b6520e1184e4fba:
     Games:
       "White Knight Chronicles II":
         BLUS30784: ["01.01"]
-    Author: "Tiers du Discord (auteur non precise)"
+    Author: "Tyler + Claude"
     Patch Version: "1.0"
     Notes: "Optionnel : desactive les bonus des tickets EXP et RG. Code tiers conserve ; credits originaux dans CREDITS.md."
     Patch:

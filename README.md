@@ -23,16 +23,16 @@ Un fichier par patch, plus deux fichiers complets qui regroupent tout.
 | `Avatar_Personnalisation_libre_patch.yml` | Personnalisation d'avatar sans ticket (essai : sauvegarde avant test) | MeganeGameuse |
 | `Georama_Free_Georama_patch.yml` | Free Georama, 70 recettes (ne fonctionne pas actuellement ; nécessite `g0101h.psarc.sdat`, non inclus) | MeganeGameuse |
 | `GeoNet_Acces_Yuvi_patch.yml`, `GeoNet_Droits_NP_Yuvi_patch.yml` | Restauration GeoNet | **Yuvi** |
-| `DLC_Restoration_Pack_patch.yml` | Restoration Pack DLC | **Corazza** |
-| `Equilibrage_Sans_bonus_EXP_RG_patch.yml`, `Equilibrage_Sans_bonus_butin_patch.yml` | Désactive les bonus des tickets | Tiers du Discord (auteur non précisé) |
+| `DLC_Restoration_Pack_patch.yml` | Restoration Pack DLC | **Tyler + Claude / Corazza + Claude** |
+| `Equilibrage_Sans_bonus_EXP_RG_patch.yml`, `Equilibrage_Sans_bonus_butin_patch.yml` | Désactive les bonus des tickets | **Tyler + Claude** |
 
 Détail des crédits : [CREDITS.md](CREDITS.md).
 
 ## Remerciements
-Merci à **Yuvi** et **Corazza** et à leur équipe pour leur travail, partagé sur le Discord de la communauté. Leurs patchs sont repris **non modifiés**, avec leur accord, et restent la propriété de leurs auteurs.
+Merci à **Yuvi**, **Corazza**, **Tyler** et à leur équipe pour leur travail, partagé sur le Discord de la communauté. Leurs patchs sont repris **non modifiés**, avec leur accord, et restent la propriété de leurs auteurs.
 
 ## Licence et usage
-Les patchs de **MeganeGameuse** sont sous licence **CC BY-NC-ND 4.0** (voir [LICENSE.md](LICENSE.md)) : utilisation et partage autorisés en citant MeganeGameuse et le lien d'origine ; modification, vente et usage commercial interdits sans accord. Les patchs de Yuvi, Corazza et du Discord restent sous la responsabilité de leurs auteurs : crédite-les toujours.
+Les patchs de **MeganeGameuse** sont sous licence **CC BY-NC-ND 4.0** (voir [LICENSE.md](LICENSE.md)) : utilisation et partage autorisés en citant MeganeGameuse et le lien d'origine ; modification, vente et usage commercial interdits sans accord. Les patchs de Yuvi, Corazza, Tyler et du Discord restent sous la responsabilité de leurs auteurs : crédite-les toujours.
 Aucun fichier du jeu n'est fourni : il faut posséder le jeu.
 
 *White Knight Chronicle - Rebirth — MeganeGameuse*

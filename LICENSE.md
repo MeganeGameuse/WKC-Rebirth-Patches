@@ -13,4 +13,4 @@ Texte officiel complet : https://creativecommons.org/licenses/by-nc-nd/4.0/legal
 
 ## Remarques
 - Aucun fichier du jeu n'est fourni ni couvert par cette licence ; le jeu appartient à ses ayants droit.
-- Les patchs de Yuvi, Corazza et du Discord de la communauté sont repris non modifiés, avec leur accord, et ne sont **pas** couverts par cette licence : ils restent à leurs auteurs.
+- Les patchs de Yuvi, Corazza, Tyler et du Discord de la communauté sont repris non modifiés, avec leur accord, et ne sont **pas** couverts par cette licence : ils restent à leurs auteurs.

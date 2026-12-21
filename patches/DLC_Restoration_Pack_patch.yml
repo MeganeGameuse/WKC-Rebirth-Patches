@@ -1,7 +1,7 @@
 Version: 1.2
 
 # WHITE KNIGHT CHRONICLES REBIRTH - Module : DLC - Restoration Pack
-# Auteur d'origine : Corazza (pack non modifie, partage confirme par Corazza sur le Discord de Yuvi)
+# Auteurs d'origine : Tyler + Claude / Corazza + Claude (pack non modifie, partage confirme par Corazza sur le Discord de Yuvi)
 # Patch autonome a importer a part (US 01.01, BLUS30784). Provenance des modules : CREDITS.md.
 
 PPU-c5e01068965ae9b5e98fc0b50b6520e1184e4fba:
@@ -9,7 +9,7 @@ PPU-c5e01068965ae9b5e98fc0b50b6520e1184e4fba:
     Games:
       "White Knight Chronicles II":
         BLUS30784: ["01.01"]
-    Author: "Corazza"
+    Author: "Tyler + Claude / Corazza + Claude"
     Patch Version: "3.1"
     Notes: "Pack DLC tiers v3.1 conserve integralement ; credits originaux dans CREDITS.md. Sauvegarder avant utilisation. Tickets, elements et terrains Georama, couleurs de chevaliers, artefacts et concierges. Table de 457 objets US. Le code source tente d exclure les contenus WKC2 non publies, mais inclut les DLC WKC1 sans verification exhaustive de leur publication. Utiliser uniquement pour les contenus auxquels vous avez droit et dans le respect des regles du service. Merci a Yuvi pour son travail de restauration reseau GeoNet, distinct du code DLC."
     Patch:
