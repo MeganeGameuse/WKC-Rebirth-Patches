@@ -28,6 +28,20 @@ Un fichier par patch, plus deux fichiers complets qui regroupent tout.
 
 Détail des crédits : [CREDITS.md](CREDITS.md).
 
+## État des patchs (25/12/2026)
+- **Panneau Cible (HUD)** : testé en jeu.
+- **Avatar - Personnalisation libre** : à l'essai, faire une copie de sa sauvegarde avant.
+- **Free Georama** : ne fonctionne pas actuellement.
+
+## Un problème ?
+| Symptôme | À vérifier |
+|---|---|
+| Le patch n'apparaît pas | Jeu `BLUS30784` en version 01.01, fichier non renommé, RPCS3 relancé |
+| Le patch n'a aucun effet | Case cochée puis **Save**, jeu relancé à neuf |
+| Plantage ou écran noir | Décocher tous les patchs, réactiver un par un, ne pas cumuler patch complet et modules |
+
+Pour signaler un problème sur le Discord : version du jeu, version de RPCS3, patchs cochés et fichier `RPCS3.log`.
+
 ## Remerciements
 Merci à **Yuvi**, **Corazza**, **Tyler** et à leur équipe pour leur travail, partagé sur le Discord de la communauté. Leurs patchs sont repris **non modifiés**, avec leur accord, et restent la propriété de leurs auteurs.
 
