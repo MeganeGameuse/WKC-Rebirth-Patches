@@ -19,7 +19,7 @@ Un fichier par patch, plus deux fichiers complets qui regroupent tout.
 | `White_Knight_ChronicleREBIRTH_patch.yml` | **Patch complet** : tous les modules réunis | Compilation MeganeGameuse |
 | `imported_patch.yml` | Identique au patch complet, au format `imported_patch.yml` de RPCS3 (ne pas l'utiliser en plus du patch complet) | Compilation MeganeGameuse |
 | `Gameplay_Smart_Aggro_patch.yml` | Aggro de proximité réduite | MeganeGameuse |
-| `HUD_Cible_patch.yml` | Panneau Cible : cristaux PV/PM, jauges et niveau (2 entrées à activer ensemble) | MeganeGameuse |
+| `HUD_Optimise_patch.yml` | HUD Optimise : panneau Cible des monstres avec cristaux PV/PM, jauges, niveau, PV max, pourcentage et alerte rouge sous 25 % (2 entrées à activer ensemble) | MeganeGameuse |
 | `Avatar_Personnalisation_libre_patch.yml` | Personnalisation d'avatar sans ticket (essai : sauvegarde avant test) | MeganeGameuse |
 | `Georama_Free_Georama_patch.yml` | Free Georama, 70 recettes (ne fonctionne pas actuellement ; nécessite `g0101h.psarc.sdat`, non inclus) | MeganeGameuse |
 | `GeoNet_Acces_Yuvi_patch.yml`, `GeoNet_Droits_NP_Yuvi_patch.yml` | Restauration GeoNet | **Yuvi** |
@@ -29,7 +29,7 @@ Un fichier par patch, plus deux fichiers complets qui regroupent tout.
 Détail des crédits : [CREDITS.md](CREDITS.md).
 
 ## État des patchs (25/12/2026)
-- **Panneau Cible (HUD)** : testé en jeu.
+- **HUD Optimise (panneau Cible)** : testé en jeu (v1.1). Il remplace l'ancien `HUD_Cible_patch.yml` : décoche les anciennes entrées « HUD Cible » avant d'importer la nouvelle version.
 - **Avatar - Personnalisation libre** : à l'essai, faire une copie de sa sauvegarde avant.
 - **Free Georama** : ne fonctionne pas actuellement.
 

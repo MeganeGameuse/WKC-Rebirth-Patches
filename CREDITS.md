@@ -11,7 +11,7 @@ Merci à l'équipe de la communauté White Knight Chronicles et à leur Discord.
 Ces patchs sont repris **non modifiés**. Ils restent la propriété de leurs auteurs.
 
 ## Patchs de MeganeGameuse
-- `HUD_Cible_patch.yml`
+- `HUD_Optimise_patch.yml` (ancien HUD Cible)
 - `Avatar_Personnalisation_libre_patch.yml` (essai)
 - `Gameplay_Smart_Aggro_patch.yml`
 - `Georama_Free_Georama_patch.yml` (ne fonctionne pas actuellement)
