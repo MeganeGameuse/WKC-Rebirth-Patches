@@ -1,19 +1,19 @@
 Version: 1.2
 
-# WHITE KNIGHT CHRONICLES REBIRTH - Module HUD Optimise v1.1 (ancien HUD Cible)
+# WHITE KNIGHT CHRONICLES REBIRTH - Module HUD Optimise v1.2 (ancien HUD Cible)
 # Auteur et mainteneur : MeganeGameuse - White Knight Chronicle - Rebirth
-# Patch autonome a importer a part. Les deux entrees vont ensemble : Cristaux PV/PM + Niveau et alerte PV.
-# Ne pas activer avec un ancien fichier HUD Cible ou un essai (meme point d accroche 0x8964F0).
+# Patch autonome a importer a part. Une seule entree : cristaux PV/PM + niveau, PV max et alerte rouge.
+# Ne pas activer avec un ancien fichier HUD (points d accroche 0x895FB0 et 0x8964F0).
 # US 01.01 uniquement (BLUS30784).
 
 PPU-c5e01068965ae9b5e98fc0b50b6520e1184e4fba:
-  "[REBIRTH] HUD Optimise - Cristaux PV/PM":
+  "[REBIRTH] HUD Optimise":
     Games:
       "White Knight Chronicles II":
         BLUS30784: ["01.01"]
     Author: "MeganeGameuse"
-    Patch Version: "1.1"
-    Notes: "Le panneau Cible des monstres reprend l affichage des allies : cristaux, jauges, PV et PM. A activer avec HUD Optimise - Niveau et alerte PV. Teste en jeu sous RPCS3 0.0.44 (US 01.01). Redemarrage du jeu requis."
+    Patch Version: "1.2"
+    Notes: "Panneau Cible des monstres : cristaux, jauges, PV et PM comme les allies, niveau, PV/PVmax et pourcentage, texte rouge sous 25 pour cent de PV. Une seule entree (deux blocs de code). Teste en jeu sous RPCS3 0.0.44 (US 01.01). Redemarrage du jeu requis."
     Patch:
       - [calloc, 0x00895FB0, 7]
       - [be32, 0x00000000, 0x2F830000]
@@ -23,15 +23,6 @@ PPU-c5e01068965ae9b5e98fc0b50b6520e1184e4fba:
       - [be32, 0x00000000, 0x409E0008]
       - [be32, 0x00000000, 0x3BA00001]
       - [be32, 0x00000000, 0x2F9D0002]
-
-  "[REBIRTH] HUD Optimise - Niveau et alerte PV":
-    Games:
-      "White Knight Chronicles II":
-        BLUS30784: ["01.01"]
-    Author: "MeganeGameuse"
-    Patch Version: "1.1"
-    Notes: "Panneau Cible : Nom (Lv. N) PV/PVmax (%). Sous 25 pour cent de PV le texte passe en rouge. Noms longs : pourcentage seul ; noms de plus de 38 caracteres inchanges. Teste en jeu sous RPCS3 0.0.44 (US 01.01). Redemarrage du jeu requis."
-    Patch:
       - [calloc, 0x008964F0, 152]
       - [be32, 0x00000000, 0x48000048]
       - [be32, 0x00000000, 0x39200001]

@@ -1082,13 +1082,13 @@ PPU-c5e01068965ae9b5e98fc0b50b6520e1184e4fba:
       - [be32, 0x00322BA8, 0x38600000]
       - [be32, 0x00321F08, 0x38600000]
 
-  "[REBIRTH] HUD Optimise - Cristaux PV/PM":
+  "[REBIRTH] HUD Optimise":
     Games:
       "White Knight Chronicles II":
         BLUS30784: ["01.01"]
     Author: "MeganeGameuse"
-    Patch Version: "1.1"
-    Notes: "Le panneau Cible des monstres reprend l affichage des allies : cristaux, jauges, PV et PM. A activer avec HUD Optimise - Niveau et alerte PV. Teste en jeu sous RPCS3 0.0.44 (US 01.01). Redemarrage du jeu requis."
+    Patch Version: "1.2"
+    Notes: "Panneau Cible des monstres : cristaux, jauges, PV et PM comme les allies, niveau, PV/PVmax et pourcentage, texte rouge sous 25 pour cent de PV. Une seule entree (deux blocs de code). Teste en jeu sous RPCS3 0.0.44 (US 01.01). Redemarrage du jeu requis."
     Patch:
       - [calloc, 0x00895FB0, 7]
       - [be32, 0x00000000, 0x2F830000]
@@ -1098,15 +1098,6 @@ PPU-c5e01068965ae9b5e98fc0b50b6520e1184e4fba:
       - [be32, 0x00000000, 0x409E0008]
       - [be32, 0x00000000, 0x3BA00001]
       - [be32, 0x00000000, 0x2F9D0002]
-
-  "[REBIRTH] HUD Optimise - Niveau et alerte PV":
-    Games:
-      "White Knight Chronicles II":
-        BLUS30784: ["01.01"]
-    Author: "MeganeGameuse"
-    Patch Version: "1.1"
-    Notes: "Panneau Cible : Nom (Lv. N) PV/PVmax (%). Sous 25 pour cent de PV le texte passe en rouge. Noms longs : pourcentage seul ; noms de plus de 38 caracteres inchanges. Teste en jeu sous RPCS3 0.0.44 (US 01.01). Redemarrage du jeu requis."
-    Patch:
       - [calloc, 0x008964F0, 152]
       - [be32, 0x00000000, 0x48000048]
       - [be32, 0x00000000, 0x39200001]
