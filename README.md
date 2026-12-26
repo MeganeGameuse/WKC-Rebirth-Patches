@@ -19,7 +19,7 @@ Un fichier par patch, plus deux fichiers complets qui regroupent tout.
 | `White_Knight_ChronicleREBIRTH_patch.yml` | **Patch complet** : tous les modules réunis | Compilation MeganeGameuse |
 | `imported_patch.yml` | Identique au patch complet, au format `imported_patch.yml` de RPCS3 (ne pas l'utiliser en plus du patch complet) | Compilation MeganeGameuse |
 | `Gameplay_Smart_Aggro_patch.yml` | Aggro de proximité réduite | MeganeGameuse |
-| `HUD_Optimise_patch.yml` | HUD Optimise : panneau Cible des monstres avec cristaux PV/PM, jauges, niveau doré à gauche, PV max, pourcentage et alerte rouge sous 25 % (une seule entrée, « HUD Optimise ») | MeganeGameuse |
+| `HUD_Optimise_patch.yml` | HUD Optimise : panneau Cible des monstres avec cristaux PV/PM, jauges, niveau doré à gauche, pourcentage de PV, alerte rouge sous 25 % et faiblesses à droite (élément et type d'arme) (une seule entrée, « HUD Optimise ») | MeganeGameuse |
 | `Avatar_Personnalisation_libre_patch.yml` | Personnalisation d'avatar sans ticket (essai : sauvegarde avant test) | MeganeGameuse |
 | `Georama_Free_Georama_patch.yml` | Free Georama, 70 recettes (ne fonctionne pas actuellement ; nécessite `g0101h.psarc.sdat`, non inclus) | MeganeGameuse |
 | `GeoNet_Acces_Yuvi_patch.yml`, `GeoNet_Droits_NP_Yuvi_patch.yml` | Restauration GeoNet | **Yuvi** |
@@ -29,7 +29,7 @@ Un fichier par patch, plus deux fichiers complets qui regroupent tout.
 Détail des crédits : [CREDITS.md](CREDITS.md).
 
 ## État des patchs (26/12/2026)
-- **HUD Optimise (panneau Cible)** : testé en jeu (v1.3) : niveau en doré à gauche des cristaux, PM à 4 chiffres lisibles. Limite connue : un nom de monstre très long peut sortir de l'écran à droite. Il remplace l'ancien `HUD_Cible_patch.yml` : décoche les anciennes entrées « HUD Cible » ou « HUD Optimise - … » avant d'importer la nouvelle version.
+- **HUD Optimise (panneau Cible)** : testé en jeu (v1.4) : niveau en doré à gauche, nom et pourcentage de PV, faiblesses à droite avec les icônes du jeu (la plus forte en élément et la plus forte en arme). Sur les gros monstres, la faiblesse à une arme peut ne concerner qu'une partie du corps. Il remplace l'ancien `HUD_Cible_patch.yml` : décoche les anciennes entrées « HUD Cible » ou « HUD Optimise - … » avant d'importer la nouvelle version.
 - **Avatar - Personnalisation libre** : à l'essai, faire une copie de sa sauvegarde avant.
 - **Free Georama** : ne fonctionne pas actuellement.
 
