@@ -29,7 +29,7 @@ Un fichier par patch, plus deux fichiers complets qui regroupent tout.
 Détail des crédits : [CREDITS.md](CREDITS.md).
 
 ## État des patchs (28/12/2026)
-- **HUD Optimise (panneau Cible)** : nouvelle présentation (v1.6) : le monstre ciblé s'affiche en haut de l'écran, comme l'équipe. De gauche à droite : buff ou debuff, faiblesses (la plus forte en élément et la plus forte en arme), cristaux, niveau en doré et nom (rouge sous 25 % de PV), avec les PV et PM en dessous. Le chronomètre des missions passe au-dessus de la mini-carte. Les alliés ciblés gardent le panneau d'origine. Sur les gros monstres, la faiblesse à une arme peut ne concerner qu'une partie du corps. Il remplace l'ancien `HUD_Cible_patch.yml` : décoche les anciennes entrées « HUD Cible » ou « HUD Optimise - … » avant d'importer la nouvelle version.
+- **HUD Optimise (panneau Cible)** : validé en jeu (v1.6), nouvelle présentation : le monstre ciblé s'affiche en haut de l'écran, comme l'équipe. De gauche à droite : buff ou debuff, faiblesses (la plus forte en élément et la plus forte en arme), cristaux, niveau en doré et nom (rouge sous 25 % de PV), avec les PV et PM en dessous. Le chronomètre des missions passe au-dessus de la mini-carte. Les alliés ciblés gardent le panneau d'origine. Sur les gros monstres, la faiblesse à une arme peut ne concerner qu'une partie du corps. Il remplace l'ancien `HUD_Cible_patch.yml` : décoche les anciennes entrées « HUD Cible » ou « HUD Optimise - … » avant d'importer la nouvelle version.
 - **Avatar - Personnalisation libre** : à l'essai, faire une copie de sa sauvegarde avant.
 - **Free Georama** : ne fonctionne pas actuellement.
 
