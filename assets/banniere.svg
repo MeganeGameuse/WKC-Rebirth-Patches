@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" width="960" height="240">
+<rect width="960" height="240" rx="18" fill="#0f131c"/>
+<rect x="8" y="8" width="944" height="224" rx="13" fill="none" stroke="#c9a54c" stroke-width="1.5" opacity=".55"/>
+<path d="M480 30l22 26-22 34-22-34z" fill="none" stroke="#e3c46f" stroke-width="3"/><path d="M480 44l10 12-10 17-10-17z" fill="#e3c46f"/>
+<text x="480" y="150" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="46" fill="#f4efe2">White Knight Chronicle Rebirth</text>
+<text x="480" y="194" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="20" fill="#c9a54c">Patchs communautaires pour RPCS3</text>
+</svg>

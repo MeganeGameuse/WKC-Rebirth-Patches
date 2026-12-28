@@ -1,9 +1,36 @@
-# ⚜️ White Knight Chronicle - Rebirth — Patchs RPCS3
+<div align="center">
 
-Patchs communautaires pour **White Knight Chronicles II** (US 01.01, `BLUS30784`) sur l'émulateur **RPCS3**.
-Créés et maintenus par **MeganeGameuse**.
+<img src="assets/banniere.svg" alt="White Knight Chronicle Rebirth" width="100%">
 
-## Comment les utiliser
+<p><b>Des patchs pour White Knight Chronicles II sur l’émulateur RPCS3.</b><br>
+Version US 01.01 (<code>BLUS30784</code>) · créés et maintenus par MeganeGameuse.</p>
+
+<p>
+<a href="https://github.com/MeganeGameuse/WKC-Rebirth-Patches/raw/main/patches/White_Knight_ChronicleREBIRTH_patch.yml"><img alt="Télécharger : patch complet" src="https://img.shields.io/badge/Télécharger-patch_complet-c9a54c?style=for-the-badge&labelColor=0f131c"></a>
+<a href="#installation-en-4-étapes"><img alt="Version : US 01.01" src="https://img.shields.io/badge/Version-US_01.01-8957e5?style=for-the-badge&labelColor=0f131c"></a>
+<a href="#état-des-patchs"><img alt="Mis à jour : 28/12/2026" src="https://img.shields.io/badge/Mis_à_jour-28/12/2026-2ea043?style=for-the-badge&labelColor=0f131c"></a>
+</p>
+
+<p><a href="#installation-en-4-étapes">Installation</a> · <a href="#les-patchs">Les patchs</a> · <a href="#état-des-patchs">État</a> · <a href="#un-problème">Dépannage</a> · <a href="#remerciements">Crédits</a></p>
+
+</div>
+
+## Installation en 4 étapes
+
+| 1️⃣ Télécharger | 2️⃣ Copier | 3️⃣ Cocher | 4️⃣ Jouer |
+|:-:|:-:|:-:|:-:|
+| le fichier<br>`_patch.yml` | dans le dossier<br>`patches` de RPCS3 | dans<br>**Manage Game Patches** | lance le jeu<br>à neuf |
+
+<div align="center">
+
+<a href="https://github.com/MeganeGameuse/WKC-Rebirth-Patches/raw/main/patches/White_Knight_ChronicleREBIRTH_patch.yml"><img alt="Télécharger : tous les patchs en un fichier" src="https://img.shields.io/badge/Télécharger-tous_les_patchs_en_un_fichier-c9a54c?style=for-the-badge&labelColor=0f131c"></a>
+
+</div>
+
+<details open>
+<summary><b>Voir les étapes détaillées</b></summary>
+<br>
+
 1. Ferme RPCS3. Télécharge le fichier `_patch.yml` qui t'intéresse (bouton **Download raw file**), ou `patches/White_Knight_ChronicleREBIRTH_patch.yml` pour tout avoir d'un coup. Ne le renomme pas.
 2. Copie-le dans le dossier `patches` de RPCS3 (celui de `rpcs3.exe`), à côté de `patch.yml`. Choisis une seule méthode : le patch complet **ou** les modules séparés, jamais les deux.
 3. Relance RPCS3, clic droit sur le jeu, **Manage Game Patches** (ou menu **Manage → Game Patches**), coche les patchs voulus pour `BLUS30784` et enregistre (**Save**). Lance ensuite le jeu à neuf.
@@ -11,7 +38,10 @@ Créés et maintenus par **MeganeGameuse**.
 
 Tutoriel complet dans le Discord de la communauté : TUTO 03, forum installation-rpcs3.
 
+</details>
+
 ## Les patchs
+
 Un fichier par patch, plus deux fichiers complets qui regroupent tout.
 
 | Fichier | Contenu | Auteur |
@@ -28,24 +58,65 @@ Un fichier par patch, plus deux fichiers complets qui regroupent tout.
 
 Détail des crédits : [CREDITS.md](CREDITS.md).
 
-## État des patchs (28/12/2026)
-- **HUD Optimise (panneau Cible)** : validé en jeu (v1.7), nouvelle présentation : le monstre ciblé s'affiche en haut de l'écran, comme l'équipe. De gauche à droite : buff ou debuff, faiblesses (la plus forte en élément et la plus forte en arme), cristaux, niveau en doré et nom (rouge sous 25 % de PV), avec les PV et PM en dessous. Le chronomètre des missions passe au-dessus de la mini-carte et la suit quand elle remonte en combat. Les alliés ciblés gardent le panneau d'origine. Sur les gros monstres, la faiblesse à une arme peut ne concerner qu'une partie du corps. Il remplace l'ancien `HUD_Cible_patch.yml` : décoche les anciennes entrées « HUD Cible » ou « HUD Optimise - … » avant d'importer la nouvelle version.
-- **Avatar - Personnalisation libre** : à l'essai, faire une copie de sa sauvegarde avant.
-- **Free Georama** : ne fonctionne pas actuellement.
+## État des patchs
 
-## Un problème ?
-| Symptôme | À vérifier |
-|---|---|
-| Le patch n'apparaît pas | Jeu `BLUS30784` en version 01.01, fichier non renommé, RPCS3 relancé |
-| Le patch n'a aucun effet | Case cochée puis **Save**, jeu relancé à neuf |
-| Plantage ou écran noir | Décocher tous les patchs, réactiver un par un, ne pas cumuler patch complet et modules |
+> [!NOTE]
+> Situation au **28/12/2026**.
+
+- ✅ **HUD Optimise (v1.7)** : validé en jeu.
+- 🧪 **Avatar - Personnalisation libre** : à l'essai, faire une copie de sa sauvegarde avant.
+- ⛔ **Free Georama** : ne fonctionne pas actuellement.
+
+<details>
+<summary><b>Tout savoir sur HUD Optimise</b></summary>
+<br>
+
+- Validé en jeu (v1.7), nouvelle présentation : le monstre ciblé s'affiche en haut de l'écran, comme l'équipe.
+- De gauche à droite : buff ou debuff, faiblesses (la plus forte en élément et la plus forte en arme), cristaux, niveau en doré et nom (rouge sous 25 % de PV), avec les PV et PM en dessous.
+- Le chronomètre des missions passe au-dessus de la mini-carte et la suit quand elle remonte en combat.
+- Les alliés ciblés gardent le panneau d'origine.
+- Sur les gros monstres, la faiblesse à une arme peut ne concerner qu'une partie du corps.
+- Il remplace l'ancien `HUD_Cible_patch.yml` : décoche les anciennes entrées « HUD Cible » ou « HUD Optimise - … » avant d'importer la nouvelle version.
+
+</details>
+
+> [!WARNING]
+> Fais une copie de ta sauvegarde avant d’essayer un patch marqué « essai ». Aucun fichier du jeu n’est fourni.
+
+## Un problème
+
+<details>
+<summary><b>Le patch n'apparaît pas</b></summary>
+<br>
+
+Jeu `BLUS30784` en version 01.01, fichier non renommé, RPCS3 relancé
+
+</details>
+
+<details>
+<summary><b>Le patch n'a aucun effet</b></summary>
+<br>
+
+Case cochée puis **Save**, jeu relancé à neuf
+
+</details>
+
+<details>
+<summary><b>Plantage ou écran noir</b></summary>
+<br>
+
+Décocher tous les patchs, réactiver un par un, ne pas cumuler patch complet et modules
+
+</details>
 
 Pour signaler un problème sur le Discord : version du jeu, version de RPCS3, patchs cochés et fichier `RPCS3.log`.
 
 ## Remerciements
+
 Merci à **Yuvi**, **Corazza**, **Tyler** et à leur équipe pour leur travail, partagé sur le Discord de la communauté. Leurs patchs sont repris **non modifiés**, avec leur accord, et restent la propriété de leurs auteurs.
 
 ## Licence et usage
+
 Les patchs de **MeganeGameuse** sont sous licence **CC BY-NC-ND 4.0** (voir [LICENSE.md](LICENSE.md)) : utilisation et partage autorisés en citant MeganeGameuse et le lien d'origine ; modification, vente et usage commercial interdits sans accord. Les patchs de Yuvi, Corazza, Tyler et du Discord restent sous la responsabilité de leurs auteurs : crédite-les toujours.
 Aucun fichier du jeu n'est fourni : il faut posséder le jeu.
 
