@@ -8,7 +8,7 @@ Version US 01.01 (<code>BLUS30784</code>) · créés et maintenus par MeganeGame
 <p>
 <a href="https://github.com/MeganeGameuse/WKC-Rebirth-Patches/raw/main/patches/White_Knight_ChronicleREBIRTH_patch.yml"><img alt="Télécharger : patch complet" src="https://img.shields.io/badge/Télécharger-patch_complet-c9a54c?style=for-the-badge&labelColor=0f131c"></a>
 <a href="#installation-en-4-étapes"><img alt="Version : US 01.01" src="https://img.shields.io/badge/Version-US_01.01-8957e5?style=for-the-badge&labelColor=0f131c"></a>
-<a href="#état-des-patchs"><img alt="Mis à jour : 28/12/2026" src="https://img.shields.io/badge/Mis_à_jour-28/12/2026-2ea043?style=for-the-badge&labelColor=0f131c"></a>
+<a href="#état-des-patchs"><img alt="Mis à jour : 29/12/2026" src="https://img.shields.io/badge/Mis_à_jour-29/12/2026-2ea043?style=for-the-badge&labelColor=0f131c"></a>
 </p>
 
 <p><a href="#installation-en-4-étapes">Installation</a> · <a href="#les-patchs">Les patchs</a> · <a href="#état-des-patchs">État</a> · <a href="#un-problème">Dépannage</a> · <a href="#remerciements">Crédits</a></p>
@@ -50,7 +50,7 @@ Un fichier par patch, plus deux fichiers complets qui regroupent tout.
 | `imported_patch.yml` | Identique au patch complet, au format `imported_patch.yml` de RPCS3 (ne pas l'utiliser en plus du patch complet) | Compilation MeganeGameuse |
 | `Gameplay_Smart_Aggro_patch.yml` | Aggro de proximité réduite | MeganeGameuse |
 | `HUD_Optimise_patch.yml` | HUD Optimise : monstre ciblé en haut de l'écran, présenté comme l'équipe (effet, faiblesses, cristaux, niveau doré, nom, PV, PM), et chronomètre des missions au-dessus de la mini-carte (une seule entrée, « HUD Optimise ») | MeganeGameuse |
-| `Avatar_Personnalisation_libre_patch.yml` | Personnalisation d'avatar sans ticket (essai : sauvegarde avant test) | MeganeGameuse |
+| `Avatar_Personnalisation_libre_patch.yml` | Personnalisation d'avatar sans ticket (copie de sauvegarde conseillée avant) | MeganeGameuse |
 | `Georama_Free_Georama_patch.yml` | Free Georama, 70 recettes (ne fonctionne pas actuellement ; nécessite `g0101h.psarc.sdat`, non inclus) | MeganeGameuse |
 | `GeoNet_Acces_Yuvi_patch.yml`, `GeoNet_Droits_NP_Yuvi_patch.yml` | Restauration GeoNet | **Yuvi** |
 | `DLC_Restoration_Pack_patch.yml` | Restoration Pack DLC | **Tyler + Claude / Corazza + Claude** |
@@ -61,10 +61,10 @@ Détail des crédits : [CREDITS.md](CREDITS.md).
 ## État des patchs
 
 > [!NOTE]
-> Situation au **28/12/2026**.
+> Situation au **29/12/2026**.
 
 - ✅ **HUD Optimise (v1.7)** : validé en jeu.
-- 🧪 **Avatar - Personnalisation libre** : à l'essai, faire une copie de sa sauvegarde avant.
+- ✅ **Avatar - Personnalisation libre (v1.0)** : validé en jeu. Fais une copie de ta sauvegarde avant. Si tu avais l'ancienne entrée « (essai) », décoche-la.
 - ⛔ **Free Georama** : ne fonctionne pas actuellement.
 
 <details>
@@ -81,7 +81,7 @@ Détail des crédits : [CREDITS.md](CREDITS.md).
 </details>
 
 > [!WARNING]
-> Fais une copie de ta sauvegarde avant d’essayer un patch marqué « essai ». Aucun fichier du jeu n’est fourni.
+> Fais une copie de ta sauvegarde avant d’essayer un nouveau patch. Aucun fichier du jeu n’est fourni.
 
 ## Un problème
 

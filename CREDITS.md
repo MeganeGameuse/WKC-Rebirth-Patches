@@ -12,7 +12,7 @@ Ces patchs sont repris **non modifiés**. Ils restent la propriété de leurs au
 
 ## Patchs de MeganeGameuse
 - `HUD_Optimise_patch.yml` (ancien HUD Cible)
-- `Avatar_Personnalisation_libre_patch.yml` (essai)
+- `Avatar_Personnalisation_libre_patch.yml`
 - `Gameplay_Smart_Aggro_patch.yml`
 - `Georama_Free_Georama_patch.yml` (ne fonctionne pas actuellement)
 
