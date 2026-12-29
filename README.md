@@ -17,9 +17,9 @@ Version US 01.01 (<code>BLUS30784</code>) · créés et maintenus par MeganeGame
 
 ## Installation en 4 étapes
 
-| 1️⃣ Télécharger | 2️⃣ Copier | 3️⃣ Cocher | 4️⃣ Jouer |
+| 1️⃣ Télécharger | 2️⃣ Importer | 3️⃣ Cocher | 4️⃣ Jouer |
 |:-:|:-:|:-:|:-:|
-| le fichier<br>`_patch.yml` | dans le dossier<br>`patches` de RPCS3 | dans<br>**Manage Game Patches** | lance le jeu<br>à neuf |
+| le fichier<br>`_patch.yml` | glisse-le dans<br>**Manage → Game Patches** | les patchs voulus,<br>puis **Save** | lance le jeu<br>à neuf |
 
 <div align="center">
 
@@ -31,9 +31,9 @@ Version US 01.01 (<code>BLUS30784</code>) · créés et maintenus par MeganeGame
 <summary><b>Voir les étapes détaillées</b></summary>
 <br>
 
-1. Ferme RPCS3. Télécharge le fichier `_patch.yml` qui t'intéresse (bouton **Download raw file**), ou `patches/White_Knight_ChronicleREBIRTH_patch.yml` pour tout avoir d'un coup. Ne le renomme pas.
-2. Copie-le dans le dossier `patches` de RPCS3 (celui de `rpcs3.exe`), à côté de `patch.yml`. Choisis une seule méthode : le patch complet **ou** les modules séparés, jamais les deux.
-3. Relance RPCS3, clic droit sur le jeu, **Manage Game Patches** (ou menu **Manage → Game Patches**), coche les patchs voulus pour `BLUS30784` et enregistre (**Save**). Lance ensuite le jeu à neuf.
+1. Télécharge le fichier `_patch.yml` qui t'intéresse (bouton **Download raw file**), ou `patches/White_Knight_ChronicleREBIRTH_patch.yml` pour tout avoir d'un coup. Ne le renomme pas.
+2. Ouvre RPCS3, menu **Manage → Game Patches**. Glisse le fichier dans cette fenêtre, puis choisis **Import** (un seul fichier à la fois). Ne le copie pas dans le dossier `patches` : RPCS3 0.0.44 ignore les fichiers séparés placés à la main. Choisis une seule méthode : le patch complet **ou** les modules séparés, jamais les deux.
+3. Dans la même fenêtre, coche les patchs voulus pour `BLUS30784` et enregistre (**Save**). Lance ensuite le jeu à neuf.
 4. Version prévue : **US 01.01 uniquement**. Ne pas activer deux versions du même module.
 
 Tutoriel complet dans le Discord de la communauté : TUTO 03, forum installation-rpcs3.
@@ -89,7 +89,9 @@ Détail des crédits : [CREDITS.md](CREDITS.md).
 <summary><b>Le patch n'apparaît pas</b></summary>
 <br>
 
-Jeu `BLUS30784` en version 01.01, fichier non renommé, RPCS3 relancé
+- Importe le fichier par **Manage → Game Patches** au lieu de le copier dans le dossier `patches`.
+- Le nom du fichier doit finir par `patch.yml` (sans « (1) »).
+- Le jeu doit être `BLUS30784`, en version 01.01.
 
 </details>
 
