@@ -8,7 +8,7 @@ Version US 01.01 (<code>BLUS30784</code>) · créés et maintenus par MeganeGame
 <p>
 <a href="https://github.com/MeganeGameuse/WKC-Rebirth-Patches/raw/main/patches/White_Knight_ChronicleREBIRTH_patch.yml"><img alt="Télécharger : patch complet" src="https://img.shields.io/badge/Télécharger-patch_complet-c9a54c?style=for-the-badge&labelColor=0f131c"></a>
 <a href="#installation-en-4-étapes"><img alt="Version : US 01.01" src="https://img.shields.io/badge/Version-US_01.01-8957e5?style=for-the-badge&labelColor=0f131c"></a>
-<a href="#état-des-patchs"><img alt="Mis à jour : 29/12/2026" src="https://img.shields.io/badge/Mis_à_jour-29/12/2026-2ea043?style=for-the-badge&labelColor=0f131c"></a>
+<a href="#état-des-patchs"><img alt="Mis à jour : 30/12/2026" src="https://img.shields.io/badge/Mis_à_jour-30/12/2026-2ea043?style=for-the-badge&labelColor=0f131c"></a>
 </p>
 
 <p><a href="#installation-en-4-étapes">Installation</a> · <a href="#les-patchs">Les patchs</a> · <a href="#état-des-patchs">État</a> · <a href="#un-problème">Dépannage</a> · <a href="#remerciements">Crédits</a></p>
@@ -61,9 +61,9 @@ Détail des crédits : [CREDITS.md](CREDITS.md).
 ## État des patchs
 
 > [!NOTE]
-> Situation au **29/12/2026**.
+> Situation au **30/12/2026**.
 
-- ✅ **HUD Optimise (v1.7)** : validé en jeu.
+- ✅ **HUD Optimise (v1.8)** : validé en jeu. Niveau à 3 chiffres et PV au-delà de 9999.
 - ✅ **Avatar - Personnalisation libre (v1.0)** : validé en jeu. Fais une copie de ta sauvegarde avant. Si tu avais l'ancienne entrée « (essai) », décoche-la.
 - ⛔ **Free Georama** : ne fonctionne pas actuellement.
 
