@@ -27,3 +27,28 @@ PPU-c5e01068965ae9b5e98fc0b50b6520e1184e4fba:
       - [be32, 0x00645E30, 0x480007F4]
       - [be32, 0x007F9978, 0x38600001]
       - [be32, 0x007FA02C, 0x48000064]
+
+# ===== VERSION JAP BCJS30042 01.15 : memes modules que le bloc US, adresses portees. valide en jeu. =====
+PPU-568099ec3d3e7f5cd2eb228a33be70c347c1a315:
+  "[REBIRTH] Avatar - Personnalisation libre":
+    Games:
+      "White Knight Chronicles II":
+        BCJS30042: ["01.15"]
+    Author: "MeganeGameuse"
+    Patch Version: "1.0"
+    Notes: "Version JAP 01.15, Valide en jeu par le responsable du projet. Pierre de logique > Personnaliser avatar, sans consommation du ticket. Faire une copie de la sauvegarde avant utilisation."
+    Patch:
+      - [be32, 0x00641E40, 0x48000964]
+      - [be32, 0x006427A4, 0x811F075C]
+      - [be32, 0x006427A8, 0x75081000]
+      - [be32, 0x006427AC, 0x40820010]
+      - [be32, 0x006427B0, 0x419EF854]
+      - [be32, 0x006427B4, 0x4BFFF690]
+      - [be32, 0x006427BC, 0x811F01CC]
+      - [be32, 0x006427C0, 0x65080800]
+      - [be32, 0x006427C4, 0x911F01CC]
+      - [be32, 0x006427C8, 0x38600001]
+      - [be32, 0x006427CC, 0x4BFFF850]
+      - [be32, 0x00643E74, 0x480007F4]
+      - [be32, 0x00800BC8, 0x38600001]
+      - [be32, 0x0080127C, 0x48000064]

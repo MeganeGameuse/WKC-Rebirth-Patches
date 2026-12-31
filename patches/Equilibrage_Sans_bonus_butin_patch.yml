@@ -15,3 +15,16 @@ PPU-c5e01068965ae9b5e98fc0b50b6520e1184e4fba:
     Patch:
       - [be32, 0x00322BA8, 0x38600000]
       - [be32, 0x00321F08, 0x38600000]
+
+# ===== VERSION JAP BCJS30042 01.15 : memes modules que le bloc US, adresses portees. valide en jeu. =====
+PPU-568099ec3d3e7f5cd2eb228a33be70c347c1a315:
+  "[REBIRTH] Equilibrage - Sans bonus de butin":
+    Games:
+      "White Knight Chronicles II":
+        BCJS30042: ["01.15"]
+    Author: "Tyler + Claude"
+    Patch Version: "1.0"
+    Notes: "Version JAP 01.15, Optionnel : desactive les tickets +1 butin et +1 recompense de quete. Code tiers conserve ; credits originaux dans CREDITS.md."
+    Patch:
+      - [be32, 0x00322848, 0x38600000]
+      - [be32, 0x00321BA8, 0x38600000]

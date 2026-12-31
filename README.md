@@ -3,12 +3,12 @@
 <img src="assets/banniere.svg" alt="White Knight Chronicle Rebirth" width="100%">
 
 <p><b>Des patchs pour White Knight Chronicles II sur l’émulateur RPCS3.</b><br>
-Version US 01.01 (<code>BLUS30784</code>) · créés et maintenus par MeganeGameuse.</p>
+Versions US 01.01 (<code>BLUS30784</code>) et JAP 01.15 (<code>BCJS30042</code>) · créés et maintenus par MeganeGameuse.</p>
 
 <p>
 <a href="https://github.com/MeganeGameuse/WKC-Rebirth-Patches/raw/main/patches/White_Knight_ChronicleREBIRTH_patch.yml"><img alt="Télécharger : patch complet" src="https://img.shields.io/badge/Télécharger-patch_complet-c9a54c?style=for-the-badge&labelColor=0f131c"></a>
-<a href="#installation-en-4-étapes"><img alt="Version : US 01.01" src="https://img.shields.io/badge/Version-US_01.01-8957e5?style=for-the-badge&labelColor=0f131c"></a>
-<a href="#état-des-patchs"><img alt="Mis à jour : 30/12/2026" src="https://img.shields.io/badge/Mis_à_jour-30/12/2026-2ea043?style=for-the-badge&labelColor=0f131c"></a>
+<a href="#installation-en-4-étapes"><img alt="Versions : US 01.01 et JAP 01.15" src="https://img.shields.io/badge/Versions-US_01.01_·_JAP_01.15-8957e5?style=for-the-badge&labelColor=0f131c"></a>
+<a href="#état-des-patchs"><img alt="Mis à jour : 31/12/2026" src="https://img.shields.io/badge/Mis_à_jour-31/12/2026-2ea043?style=for-the-badge&labelColor=0f131c"></a>
 </p>
 
 <p><a href="#installation-en-4-étapes">Installation</a> · <a href="#les-patchs">Les patchs</a> · <a href="#état-des-patchs">État</a> · <a href="#un-problème">Dépannage</a> · <a href="#remerciements">Crédits</a></p>
@@ -33,8 +33,8 @@ Version US 01.01 (<code>BLUS30784</code>) · créés et maintenus par MeganeGame
 
 1. Télécharge le fichier `_patch.yml` qui t'intéresse (bouton **Download raw file**), ou `patches/White_Knight_ChronicleREBIRTH_patch.yml` pour tout avoir d'un coup. Ne le renomme pas.
 2. Ouvre RPCS3, menu **Manage → Game Patches**. Glisse le fichier dans cette fenêtre, puis choisis **Import** (un seul fichier à la fois). Ne le copie pas dans le dossier `patches` : RPCS3 0.0.44 ignore les fichiers séparés placés à la main. Choisis une seule méthode : le patch complet **ou** les modules séparés, jamais les deux.
-3. Dans la même fenêtre, coche les patchs voulus pour `BLUS30784` et enregistre (**Save**). Lance ensuite le jeu à neuf.
-4. Version prévue : **US 01.01 uniquement**. Ne pas activer deux versions du même module.
+3. Dans la même fenêtre, coche les patchs voulus pour ton jeu (`BLUS30784` ou `BCJS30042`) et enregistre (**Save**). Lance ensuite le jeu à neuf.
+4. Versions prévues : **US 01.01** et **JAP 01.15**. Chaque fichier contient les deux : RPCS3 applique celle de ton jeu. Ne pas activer deux versions du même module.
 
 Tutoriel complet dans le Discord de la communauté : TUTO 03, forum installation-rpcs3.
 
@@ -61,8 +61,9 @@ Détail des crédits : [CREDITS.md](CREDITS.md).
 ## État des patchs
 
 > [!NOTE]
-> Situation au **30/12/2026**.
+> Situation au **31/12/2026**.
 
+- ✅ **Version JAP 01.15** : les mêmes modules que la version US, dans les mêmes fichiers.
 - ✅ **HUD Optimise (v1.8)** : validé en jeu. Niveau à 3 chiffres et PV au-delà de 9999.
 - ✅ **Avatar - Personnalisation libre (v1.0)** : validé en jeu. Fais une copie de ta sauvegarde avant. Si tu avais l'ancienne entrée « (essai) », décoche-la.
 - ⛔ **Free Georama** : ne fonctionne pas actuellement.
@@ -91,7 +92,7 @@ Détail des crédits : [CREDITS.md](CREDITS.md).
 
 - Importe le fichier par **Manage → Game Patches** au lieu de le copier dans le dossier `patches`.
 - Le nom du fichier doit finir par `patch.yml` (sans « (1) »).
-- Le jeu doit être `BLUS30784`, en version 01.01.
+- Le jeu doit être `BLUS30784` en version 01.01, ou `BCJS30042` en version 01.15.
 
 </details>
 
@@ -115,7 +116,7 @@ Pour signaler un problème sur le Discord : version du jeu, version de RPCS3, pa
 
 ## Remerciements
 
-Merci à **Yuvi**, **Corazza**, **Tyler** et à leur équipe pour leur travail, partagé sur le Discord de la communauté. Leurs patchs sont repris **non modifiés**, avec leur accord, et restent la propriété de leurs auteurs.
+Merci à **Yuvi**, **Corazza**, **Tyler** et à leur équipe pour leur travail, partagé sur le Discord de la communauté. Leurs patchs sont repris avec leur accord : la partie US n’est **pas modifiée**, la partie JAP est une adaptation des mêmes patchs. Ils restent la propriété de leurs auteurs.
 
 ## Licence et usage
 

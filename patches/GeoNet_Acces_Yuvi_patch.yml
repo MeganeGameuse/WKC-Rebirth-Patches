@@ -15,3 +15,18 @@ PPU-c5e01068965ae9b5e98fc0b50b6520e1184e4fba:
     Patch:
       - [be32, 0x0092CA60, 0x4829A171]
       - [be32, 0x0092CA68, 0x3BA00000]
+
+# ===== VERSION JAP BCJS30042 01.15 : memes modules que le bloc US, adresses portees. valide en jeu. =====
+PPU-568099ec3d3e7f5cd2eb228a33be70c347c1a315:
+  "[REBIRTH] GeoNet - Acces (Yuvi)":
+    Games:
+      "White Knight Chronicles II":
+        BCJS30042: ["01.15"]
+    Author: "Yuvi"
+    Patch Version: "1.0"
+    Notes: "Version JAP 01.15, Restauration de l acces GeoNet (code produit). Remerciements a Yuvi pour son travail de restauration reseau. Travail de Yuvi, non modifie."
+    Patch:
+      - [be32, 0x009310DC, 0x4829ABA5]
+      - [be32, 0x009310E4, 0x60000000]
+      - [be32, 0x009310E8, 0x60000000]
+      - [be32, 0x009310EC, 0x60000000]

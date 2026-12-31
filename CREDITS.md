@@ -8,7 +8,7 @@ Merci à l'équipe de la communauté White Knight Chronicles et à leur Discord.
 | `DLC_Restoration_Pack_patch.yml` (Restoration Pack DLC) | **Tyler + Claude / Corazza + Claude** |
 | `Equilibrage_Sans_bonus_EXP_RG_patch.yml`, `Equilibrage_Sans_bonus_butin_patch.yml` | **Tyler + Claude** (Discord de la communauté) |
 
-Ces patchs sont repris **non modifiés**. Ils restent la propriété de leurs auteurs.
+Leur partie US est reprise **non modifiée** ; la partie JAP 01.15 est une adaptation des mêmes patchs par MeganeGameuse. Ils restent la propriété de leurs auteurs.
 
 ## Patchs de MeganeGameuse
 - `HUD_Optimise_patch.yml` (ancien HUD Cible)
